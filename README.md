@@ -24,22 +24,11 @@
   <img src="assets/divider-start-light.svg" alt="boot divider" width="100%"/>
 </picture>
 
-```bash
-$ whoami
-> vaishnav // human, allegedly. rendered in 1-bit, still loading.
-
-$ cat interests.txt
-> AI/ML · RAG & agents · quant finance · C++ · poking at complex systems until they make sense
-
-$ cat experience.log
-> AI/ML intern @ India Meteorological Department, Pune (summer '26)
-> built a reusable aviation-weather ML pipeline: messy raw sensor data in,
-> clean, validated, ML-ready time series out. then benchmarked forecasting
-> models on accuracy vs robustness vs compute so ops folks could actually pick one.
-
-$ uptime
-> powered by monster, deadlines, and an unreasonable number of open tabs
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img src="assets/terminal-light.svg" alt="terminal: whoami -> vaishnav, human allegedly. interests: AI/ML, RAG and agents, quant finance, C++. experience: AI/ML intern at IMD Pune building an aviation-weather ML pipeline. uptime: powered by monster." width="100%"/>
+</picture>
 
 ## what i've been up to
 
