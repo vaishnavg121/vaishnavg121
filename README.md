@@ -61,6 +61,10 @@ skill_tree.exe
 └── systems & low-level ..... ██████░░░░  assembly builds character
 ```
 
+## when i'm not coding
+
+watching a film, sketching something, or PC gaming, which honestly explains the pixel art.
+
 ## ping me
 
 <p align="center">
@@ -72,7 +76,3 @@ skill_tree.exe
 </p>
 
 <p align="center"><sub>linkedin &nbsp;·&nbsp; personal mail &nbsp;·&nbsp; portfolio: <a href="https://vaishnav-gadamsetty.vercel.app">vaishnav-gadamsetty.vercel.app</a> &nbsp;·&nbsp; college mail: <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in">f20240026@hyderabad.bits-pilani.ac.in</a></sub></p>
-
-## when i'm not coding
-
-watching a film, sketching something, or PC gaming, which honestly explains the pixel art.
