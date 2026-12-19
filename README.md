@@ -88,6 +88,6 @@ watching a film 🎬, sketching something ✏️, or PC gaming 🖥️, which ho
 
 <div align="center">
 
-<sub>✦ banner: 480px wide, 1-bit, atkinson-dithered, dissolves into whatever theme you're on ✦</sub>
+<sub>✦ banner: 960px wide, 1-bit, atkinson-dithered, dissolves into whatever theme you're on ✦</sub>
 
 </div>
