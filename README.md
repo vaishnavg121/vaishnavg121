@@ -98,10 +98,10 @@ skill_tree.exe
   &nbsp;&nbsp;
   <a href="mailto:gvnagavaishnav@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Personal email"/></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/vaishnavg121"><img src="https://skillicons.dev/icons?i=github" width="52" alt="GitHub"/></a>
+  <a href="https://vaishnav-gadamsetty.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="52" alt="Portfolio"/></a>
 </p>
 
-<p align="center"><sub>linkedin &nbsp;·&nbsp; personal mail &nbsp;·&nbsp; github &nbsp;·&nbsp; college mail: <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in">f20240026@hyderabad.bits-pilani.ac.in</a></sub></p>
+<p align="center"><sub>linkedin &nbsp;·&nbsp; personal mail &nbsp;·&nbsp; portfolio: <a href="https://vaishnav-gadamsetty.vercel.app">vaishnav-gadamsetty.vercel.app</a> &nbsp;·&nbsp; college mail: <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in">f20240026@hyderabad.bits-pilani.ac.in</a></sub></p>
 
 ## when i'm not coding
 
