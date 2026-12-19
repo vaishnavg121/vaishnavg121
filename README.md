@@ -51,20 +51,6 @@ so here's the deal: i like taking ideas that sound cool on paper and actually bu
 
 ## loadout
 
-**languages i think in**<br>
-<img src="https://skillicons.dev/icons?i=cpp,py,ts,java,c" height="44" alt="C++, Python, TypeScript, Java, C"/>
-
-**ml & data**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,postgres,sqlite" height="44" alt="PyTorch, scikit-learn, PostgreSQL, SQLite"/><br>
-<sub>plus the icon-less regulars: numpy, pandas, duckdb, vector dbs</sub>
-
-**web & backend**<br>
-<img src="https://skillicons.dev/icons?i=nextjs,react,fastapi,express,prisma" height="44" alt="Next.js, React, FastAPI, Express, Prisma"/>
-
-**shipping & tooling**<br>
-<img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,vitest,vercel" height="44" alt="Git, GitHub Actions, Docker, Linux, Vitest, Vercel"/><br>
-<sub>and pytest, because untested code is just a rumour</sub>
-
 ```text
 skill_tree.exe
 ├── AI & ML ................. ████████░░  leveling up
