@@ -1,77 +1,42 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="1-bit dithered me, arms wide open, inside a retro computer window" width="100%"/>
-</picture>
-
-<a href="https://github.com/vaishnavg121">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=hey%2C+i'm+vaishnav;i+build+agents+that+(mostly)+behave;CS+%2B+finance+%40+BITS+Pilani;powered+by+monster">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=1F2328&center=true&vCenter=true&width=640&lines=hey%2C+i'm+vaishnav;i+build+agents+that+(mostly)+behave;CS+%2B+finance+%40+BITS+Pilani;powered+by+monster">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=1F2328&center=true&vCenter=true&width=640&lines=hey%2C+i'm+vaishnav;i+build+agents+that+(mostly)+behave;CS+%2B+finance+%40+BITS+Pilani;powered+by+monster" alt="typing intro"/>
-  </picture>
-</a>
-
-`B.E. CS + minor in finance @ BITS Pilani, Hyderabad` · `ex-AI/ML intern @ IMD` · `agentic systems` · `quant curious`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-light.svg" alt="1-bit dithered me, arms wide open, inside a retro computer window" width="100%"/></picture>
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-start-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-start-light.svg">
-  <img src="assets/divider-start-light.svg" alt="boot divider" width="100%"/>
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-01-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-01-light.svg"><img src="assets/sec-01-light.svg" alt="01 // whoami" width="100%"/></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img src="assets/terminal-light.svg" alt="terminal: whoami -> vaishnav, human allegedly. interests: AI/ML, RAG and agents, quant finance, C++. experience: AI/ML intern at IMD Pune building an aviation-weather ML pipeline. uptime: powered by monster." width="100%"/>
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/neofetch-light.svg"><img src="assets/neofetch-light.svg" alt="neofetch: B.E. CS + minor in finance at BITS Pilani Hyderabad. agentic systems, RAG, quant finance. builds Milo. ex-AI/ML intern at IMD Pune. fuel: monster." width="100%"/></picture>
 
-## what i've been up to
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-02-light.svg"><img src="assets/sec-02-light.svg" alt="02 // projects" width="100%"/></picture>
 
-so here's the deal: i like taking ideas that sound cool on paper and actually building them out so i can mess with them. lately that's meant a desktop app that wrangles coding agents, a legal agent that cites its sources, weather pipelines for airports, and an app that splits bills down to the paisa. basically anywhere algorithms, data and real engineering bump into each other, that's where you'll find me.
+so here's the deal: i like taking ideas that sound cool on paper and actually building them out so i can mess with them. basically anywhere algorithms, data and real engineering bump into each other, that's where you'll find me.
 
-| project | the gist | stack |
-|---|---|---|
-| **Milo** <br><sub>private, still cooking</sub> | my own local-first AI coding environment for Windows. integrated terminal, a Work mode, and it runs multiple coding agents (OpenCode, Antigravity) under one roof. more agent runtimes plugging in next. | `TypeScript` `Windows` `desktop` |
-| [**Swa.Neeti**](https://github.com/vaishnavg121/swa-neeti) | an agentic legal research system for Indian law. you give it raw case facts, it asks what's missing, spots the legal issues, plans the research and writes grounded analysis. hybrid RAG over 8 Central Acts + Supreme Court case law (BGE-M3, lexical + semantic, RRF fusion), and a typed evidence graph that blocks made-up authorities. | `Python` `TypeScript` `pgvector` `Next.js` |
-| [**Windy**](https://github.com/vaishnavg121/Windy) | agentic weather analytics over ~15M observations from 5 airports. DuckDB for the heavy lifting, natural-language intent routing, PCA + K-Means to find weather regimes, RAG on NVIDIA Nemotron embeddings, live SSE telemetry, and 32 regression tests keeping it honest. | `Python` `DuckDB` `scikit-learn` `FastAPI` |
-| **Airport Visibility Forecasting** | end-to-end forecasting across 4 airports and 5 sensor streams synced at 15-second resolution. pitted 15+ classical models against LSTM, GRU, CNN-LSTM and Attention-LSTM; the GRU hit R² 0.99 on cloud base. stuff pilots care about. | `Python` `XGBoost` `LSTM / GRU` |
-| [**Spenza**](https://github.com/vaishnavg121/Spenza) | expense splitting, done properly. a PWA with groups, balances and settlements, integer money, deterministic rounding and idempotent workflows, so no floating-point rupees go missing. | `Next.js` `React` `TypeScript` `Prisma` `PostgreSQL` |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-milo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-milo-light.svg"><img src="assets/card-milo-light.svg" alt="Milo: my own local-first AI coding environment for Windows (private, still cooking)" width="100%"/></picture>
 
-## loadout
-
-```text
-skill_tree.exe
-├── AI & ML ................. ████████░░  leveling up
-├── RAG & agents ............ █████████░  main quest
-├── quant finance ........... ███████░░░  side quest that became a main quest
-├── time-series forecasting . ████████░░  thanks, IMD
-├── DSA ..................... ███████░░░  grinding
-└── systems & low-level ..... ██████░░░░  assembly builds character
-```
-
-## when i'm not coding
-
-watching a film, sketching something, or PC gaming, which honestly explains the pixel art.
-
-## ping me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/venkatanaga-vaishnav-gadamsetty-27925a370"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;
-  <a href="mailto:gvnagavaishnav@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Personal email"/></a>
-  &nbsp;&nbsp;
-  <a href="https://vaishnav-gadamsetty.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="52" alt="Portfolio"/></a>
+<p>
+  <a href="https://github.com/vaishnavg121/swa-neeti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swa-neeti-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-swa-neeti-light.svg"><img src="assets/card-swa-neeti-light.svg" alt="Swa.Neeti: agentic legal research for Indian law" width="49%"/></picture></a>
+  <a href="https://github.com/vaishnavg121/Windy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-windy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-windy-light.svg"><img src="assets/card-windy-light.svg" alt="Windy: agentic weather analytics" width="49%"/></picture></a>
 </p>
 
-<p align="center"><sub>linkedin &nbsp;·&nbsp; personal mail &nbsp;·&nbsp; portfolio: <a href="https://vaishnav-gadamsetty.vercel.app">vaishnav-gadamsetty.vercel.app</a> &nbsp;·&nbsp; college mail: <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in">f20240026@hyderabad.bits-pilani.ac.in</a></sub></p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-visibility-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-visibility-light.svg"><img src="assets/card-visibility-light.svg" alt="Airport visibility forecasting research" width="49%"/></picture>
+  <a href="https://github.com/vaishnavg121/Spenza"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spenza-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spenza-light.svg"><img src="assets/card-spenza-light.svg" alt="Spenza: expense splitting, done properly" width="49%"/></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-end-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-end-light.svg">
-  <img src="assets/divider-end-light.svg" alt="end of file" width="100%"/>
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-03-light.svg"><img src="assets/sec-03-light.svg" alt="03 // stats" width="100%"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-light.svg" alt="character sheet: AI & ML 8/10, RAG & agents 9/10, quant finance 7/10, time-series 8/10, DSA 7/10, low-level 6/10" width="100%"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-04-light.svg"><img src="assets/sec-04-light.svg" alt="04 // ping me" width="100%"/></picture>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/venkatanaga-vaishnav-gadamsetty-27925a370"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="24%"/></picture></a>
+  <a href="mailto:gvnagavaishnav@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-mail-light.svg"><img src="assets/btn-mail-light.svg" alt="Gmail" width="24%"/></picture></a>
+  <a href="https://vaishnav-gadamsetty.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" width="24%"/></picture></a>
+  <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-bits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-bits-light.svg"><img src="assets/btn-bits-light.svg" alt="BITS mail" width="24%"/></picture></a>
+</p>
+
+<p align="center"><sub>gvnagavaishnav@gmail.com &nbsp;·&nbsp; vaishnav-gadamsetty.vercel.app &nbsp;·&nbsp; f20240026@hyderabad.bits-pilani.ac.in</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-eof-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-eof-light.svg"><img src="assets/sec-eof-light.svg" alt="end of file" width="100%"/></picture>
