@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-bw-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-bw-light.png">
-  <img src="assets/banner-bw-light.png" alt="1-bit dithered me, arms wide open, melting into the page" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="1-bit dithered me, arms wide open, inside a retro computer window" width="100%"/>
 </picture>
 
 <a href="https://github.com/vaishnavg121">
@@ -18,7 +18,11 @@
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-start-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-start-light.svg">
+  <img src="assets/divider-start-light.svg" alt="boot divider" width="100%"/>
+</picture>
 
 ```bash
 $ whoami
@@ -76,3 +80,9 @@ watching a film, sketching something, or PC gaming, which honestly explains the 
 </p>
 
 <p align="center"><sub>linkedin &nbsp;·&nbsp; personal mail &nbsp;·&nbsp; portfolio: <a href="https://vaishnav-gadamsetty.vercel.app">vaishnav-gadamsetty.vercel.app</a> &nbsp;·&nbsp; college mail: <a href="mailto:f20240026@hyderabad.bits-pilani.ac.in">f20240026@hyderabad.bits-pilani.ac.in</a></sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-end-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-end-light.svg">
+  <img src="assets/divider-end-light.svg" alt="end of file" width="100%"/>
+</picture>
