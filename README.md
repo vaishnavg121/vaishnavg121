@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-pixel.png" alt="pixel-art me, arms wide open, plaid shirt, golden hour" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-bw-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-bw-light.png">
+  <img src="assets/banner-bw-light.png" alt="1-bit dithered me, arms wide open, melting into the page" width="100%"/>
+</picture>
 
 <a href="https://github.com/vaishnavg121">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=F2B84B&center=true&vCenter=true&width=620&lines=hey%2C+i'm+vaishnav+%F0%9F%91%BE;i+build+agents+that+(mostly)+behave;RAG+%C2%B7+finance+%C2%B7+C%2B%2B+%C2%B7+vibes;currently+rendering+at+96x96+px" alt="typing intro"/>
@@ -84,6 +88,6 @@ watching a film 🎬, sketching something ✏️, or PC gaming 🖥️, which ho
 
 <div align="center">
 
-<sub>✦ portrait generated pixel by pixel: 96×96, 28 colours, zero AI face-swaps ✦</sub>
+<sub>✦ banner: 240px wide, 1-bit, bayer-dithered, dissolves into whatever theme you're on ✦</sub>
 
 </div>
